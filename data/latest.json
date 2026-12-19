@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T12:33:00Z",
+  "generated_at": "2026-12-19T21:29:42Z",
   "status": "ok",
   "warnings": [],
   "networks": {
@@ -8,15 +8,15 @@
       "network": "avalanche",
       "name": "Avalanche Primary Network",
       "chain_heights": {
-        "p_chain_height": "26149238"
+        "p_chain_height": "26151472"
       },
       "metrics": {
-        "active_validators": 610,
-        "total_weight": "187533419693721331",
+        "active_validators": 613,
+        "total_weight": "187610328371654375",
         "weight_unit": "nAVAX",
-        "delegated_weight": "39674872455684012",
-        "top10_share": 0.158472,
-        "max_share": 0.015997,
+        "delegated_weight": "39553758389282486",
+        "top10_share": 0.158407,
+        "max_share": 0.015991,
         "nakamoto": {
           "n_33": 25,
           "n_50": 46
@@ -27,71 +27,71 @@
           "node_id": "NodeID-PwzgrFZuS2tp8EmG6z2MsqRc2872NBHJz",
           "weight": "3000000000000000",
           "delegator_weight": "0",
-          "share": 0.015997,
-          "uptime": "99.7426"
+          "share": 0.015991,
+          "uptime": "99.6436"
         },
         {
           "node_id": "NodeID-7pDhCWQKNrpCjTL6tB7uNvBUnBQ5amgob",
           "weight": "2999999000000000",
           "delegator_weight": "0",
-          "share": 0.015997,
-          "uptime": "90.4671"
+          "share": 0.015991,
+          "uptime": "90.5850"
         },
         {
           "node_id": "NodeID-8su1eeSjb4emswAx453du7ya3Pp8p2wSe",
           "weight": "2999994000000000",
           "delegator_weight": "0",
-          "share": 0.015997,
-          "uptime": "99.9695"
+          "share": 0.015991,
+          "uptime": "99.9659"
         },
         {
           "node_id": "NodeID-HqeE7wcqkoZwhnwv6ADxudhZvoSH76pcw",
           "weight": "2999990000000000",
           "delegator_weight": "0",
-          "share": 0.015997,
-          "uptime": "99.9296"
+          "share": 0.015991,
+          "uptime": "99.9325"
         },
         {
           "node_id": "NodeID-EboRgvw57eqzfafbFxwF3NAPLLFaNQjin",
           "weight": "2999990000000000",
           "delegator_weight": "0",
-          "share": 0.015997,
-          "uptime": "99.9767"
+          "share": 0.015991,
+          "uptime": "99.9782"
         },
         {
           "node_id": "NodeID-Ha5u99aoKUdNdTdomp8bQcWHUw8PSF7em",
           "weight": "2985425000000000",
           "delegator_weight": "0",
-          "share": 0.015919,
-          "uptime": "99.9482"
+          "share": 0.015913,
+          "uptime": "99.9582"
         },
         {
           "node_id": "NodeID-LWNS6TbpdhoMKk2sBJyNmte39qUukb23R",
           "weight": "2949561316667610",
           "delegator_weight": "0",
-          "share": 0.015728,
-          "uptime": "99.9513"
+          "share": 0.015722,
+          "uptime": "99.9586"
         },
         {
           "node_id": "NodeID-Q1ZzBXtcP9xUMTEUEks5cpx9f1q3tTjT5",
           "weight": "2927940165000293",
           "delegator_weight": "934879283893",
-          "share": 0.015613,
-          "uptime": "99.9137"
+          "share": 0.015606,
+          "uptime": "99.9041"
         },
         {
           "node_id": "NodeID-PCZJk3NoSfpD32WokykYHKrKuE814SAVM",
           "weight": "2927911337830253",
           "delegator_weight": "0",
-          "share": 0.015613,
-          "uptime": "99.9678"
+          "share": 0.015606,
+          "uptime": "99.9697"
         },
         {
           "node_id": "NodeID-Hq4MpMS7A2WXakmiEEPC2S7iccY5zVEWA",
           "weight": "2927902539936947",
           "delegator_weight": "0",
-          "share": 0.015613,
-          "uptime": "99.9185"
+          "share": 0.015606,
+          "uptime": "99.9163"
         }
       ],
       "weights_sorted_desc": [
@@ -175,7 +175,7 @@
         "760016240000000",
         "759000000000000",
         "755438358285233",
-        "713333322405679",
+        "713997418583305",
         "713051683152017",
         "705457000000000",
         "679666834633627",
@@ -363,6 +363,7 @@
         "52516906547817",
         "51260117041685",
         "50736659189451",
+        "50226543782025",
         "50179000000000",
         "50000000000000",
         "50000000000000",
@@ -410,6 +411,7 @@
         "25185863540329",
         "25000000000000",
         "24399999835605",
+        "24225999528317",
         "23923268000000",
         "23365540129501",
         "22471028030970",
@@ -441,7 +443,7 @@
         "14000000000000",
         "13826610475733",
         "13745889648103",
-        "13714910691246",
+        "13717830248329",
         "13000000000000",
         "12358000000000",
         "12220000000000",
@@ -500,7 +502,7 @@
         "3795000000000",
         "3768000000000",
         "3750000000000",
-        "3743415759788",
+        "3744212028075",
         "3695000000000",
         "3687015144253",
         "3600000000000",
@@ -535,8 +537,8 @@
         "2600000000000",
         "2597627219394",
         "2595000000000",
+        "2592222855983",
         "2591814227018",
-        "2591671656477",
         "2588763278160",
         "2500000000000",
         "2500000000000",
@@ -544,7 +546,6 @@
         "2488000000000",
         "2466633228200",
         "2464100585030",
-        "2463084773807",
         "2453472200984",
         "2447232305418",
         "2442910850896",
@@ -563,6 +564,7 @@
         "2226281848735",
         "2218617194933",
         "2200000000000",
+        "2200000000000",
         "2190000000000",
         "2171344514035",
         "2128000000000",
@@ -577,6 +579,7 @@
         "2065953411538",
         "2056000000000",
         "2050000000000",
+        "2050000000000",
         "2047648093965",
         "2047000000000",
         "2046717215104",
@@ -586,7 +589,7 @@
         "2030000000000",
         "2026000000000",
         "2021498000000",
-        "2019225910654",
+        "2019655513634",
         "2017485647661",
         "2016075433457",
         "2013688835214",
@@ -596,7 +599,7 @@
         "2007689570641",
         "2007498352535",
         "2007211122126",
-        "2005358587411",
+        "2005785178438",
         "2004913386781",
         "2002989995865",
         "2002437228410",
@@ -732,13 +735,13 @@
       "network": "polygon_pos",
       "name": "Polygon PoS (Heimdall v2 + Bor)",
       "chain_heights": {
-        "heimdall_height": "60566684"
+        "heimdall_height": "60592974"
       },
       "heimdall": {
         "active_validators": 99,
-        "total_voting_power": "3777176173",
-        "top10_share": 0.672061,
-        "max_share": 0.120411,
+        "total_voting_power": "3777071130",
+        "top10_share": 0.672184,
+        "max_share": 0.120478,
         "nakamoto": {
           "n_33": 4,
           "n_50": 7
@@ -748,70 +751,70 @@
         {
           "val_id": "163",
           "signer": "0x69f5c4d08f6bc8cd29fe5f004d46fb566270868d",
-          "voting_power": "454812580",
-          "share": 0.120411,
+          "voting_power": "455052580",
+          "share": 0.120478,
           "name": "Upbit Staking"
         },
         {
           "val_id": "87",
           "signer": "0x1efecb61a2f80aa34d3b9218b564a64d05946290",
           "voting_power": "405734608",
-          "share": 0.107417,
+          "share": 0.10742,
           "name": "Figment"
         },
         {
           "val_id": "142",
           "signer": "0x0e8d3a5f8c7528fa8a0cb8d8a62482bb56f287a9",
-          "voting_power": "385484372",
-          "share": 0.102056,
+          "voting_power": "385626122",
+          "share": 0.102097,
           "name": "Coinbase"
         },
         {
           "val_id": "194",
           "signer": "0x203847fbc212987f83680e0682e45e930eb11b0e",
           "voting_power": "250817715",
-          "share": 0.066403
+          "share": 0.066405
         },
         {
           "val_id": "139",
           "signer": "0x794e44d1334a56fea7f4df12633b88820d0c5888",
           "voting_power": "207780135",
-          "share": 0.055009,
+          "share": 0.055011,
           "name": "Matic Power"
         },
         {
           "val_id": "88",
           "signer": "0xbd1a2b2962fd833caa4e5b8792b2b9b30066eb20",
           "voting_power": "182282424",
-          "share": 0.048259,
+          "share": 0.04826,
           "name": "Kraken"
         },
         {
           "val_id": "143",
           "signer": "0x048cfedf907c4c9ddd11ff882380906e78e84bbe",
           "voting_power": "178675045",
-          "share": 0.047304,
+          "share": 0.047305,
           "name": "Blockdaemon"
         },
         {
           "val_id": "47",
           "signer": "0xb514443af4fd443a7826f72393149f98a9e8d736",
-          "voting_power": "175675302",
-          "share": 0.04651,
+          "voting_power": "175686654",
+          "share": 0.046514,
           "name": "Kiln x Ownest 🔸 Pro Staking 🔸"
         },
         {
           "val_id": "137",
           "signer": "0x67b94473d81d0cd00849d563c94d0432ac988b49",
-          "voting_power": "158375233",
-          "share": 0.04193,
+          "voting_power": "158375507",
+          "share": 0.041931,
           "name": "Binance Node"
         },
         {
           "val_id": "18",
           "signer": "0x9ead03f7136fc6b4bdb0780b00a1c14ae5a8b6d0",
           "voting_power": "138856950",
-          "share": 0.036762,
+          "share": 0.036763,
           "name": "Luganodes"
         }
       ],
@@ -819,101 +822,101 @@
         {
           "val_id": "163",
           "signer": "0x69f5c4d08f6bc8cd29fe5f004d46fb566270868d",
-          "voting_power": "454812580",
-          "share": 0.120411,
+          "voting_power": "455052580",
+          "share": 0.120478,
           "name": "Upbit Staking"
         },
         {
           "val_id": "87",
           "signer": "0x1efecb61a2f80aa34d3b9218b564a64d05946290",
           "voting_power": "405734608",
-          "share": 0.107417,
+          "share": 0.10742,
           "name": "Figment"
         },
         {
           "val_id": "142",
           "signer": "0x0e8d3a5f8c7528fa8a0cb8d8a62482bb56f287a9",
-          "voting_power": "385484372",
-          "share": 0.102056,
+          "voting_power": "385626122",
+          "share": 0.102097,
           "name": "Coinbase"
         },
         {
           "val_id": "194",
           "signer": "0x203847fbc212987f83680e0682e45e930eb11b0e",
           "voting_power": "250817715",
-          "share": 0.066403
+          "share": 0.066405
         },
         {
           "val_id": "139",
           "signer": "0x794e44d1334a56fea7f4df12633b88820d0c5888",
           "voting_power": "207780135",
-          "share": 0.055009,
+          "share": 0.055011,
           "name": "Matic Power"
         },
         {
           "val_id": "88",
           "signer": "0xbd1a2b2962fd833caa4e5b8792b2b9b30066eb20",
           "voting_power": "182282424",
-          "share": 0.048259,
+          "share": 0.04826,
           "name": "Kraken"
         },
         {
           "val_id": "143",
           "signer": "0x048cfedf907c4c9ddd11ff882380906e78e84bbe",
           "voting_power": "178675045",
-          "share": 0.047304,
+          "share": 0.047305,
           "name": "Blockdaemon"
         },
         {
           "val_id": "47",
           "signer": "0xb514443af4fd443a7826f72393149f98a9e8d736",
-          "voting_power": "175675302",
-          "share": 0.04651,
+          "voting_power": "175686654",
+          "share": 0.046514,
           "name": "Kiln x Ownest 🔸 Pro Staking 🔸"
         },
         {
           "val_id": "137",
           "signer": "0x67b94473d81d0cd00849d563c94d0432ac988b49",
-          "voting_power": "158375233",
-          "share": 0.04193,
+          "voting_power": "158375507",
+          "share": 0.041931,
           "name": "Binance Node"
         },
         {
           "val_id": "18",
           "signer": "0x9ead03f7136fc6b4bdb0780b00a1c14ae5a8b6d0",
           "voting_power": "138856950",
-          "share": 0.036762,
+          "share": 0.036763,
           "name": "Luganodes"
         },
         {
           "val_id": "94",
           "signer": "0x264379c47e653dafa153841a995cf975b6a02ed7",
           "voting_power": "123225843",
-          "share": 0.032624
+          "share": 0.032625
         },
         {
           "val_id": "72",
           "signer": "0xce7fcb674ba27a952c71061b649fb5a5746f3b2b",
-          "voting_power": "118286222",
-          "share": 0.031316
+          "voting_power": "118186222",
+          "share": 0.03129
         },
         {
           "val_id": "91",
           "signer": "0xe8de70b95a4d105aff6584a722242726016956fe",
           "voting_power": "113380300",
-          "share": 0.030017
+          "share": 0.030018
         },
         {
           "val_id": "93",
           "signer": "0x233d596e31ed170da60209fe5701800c6b086cb7",
           "voting_power": "110266742",
-          "share": 0.029193
+          "share": 0.029194
         },
         {
           "val_id": "162",
           "signer": "0xf75eaa3d40152b56d2f4d60055fe3547b9a2105a",
-          "voting_power": "77889391",
-          "share": 0.020621
+          "voting_power": "77789391",
+          "share": 0.020595
         },
         {
           "val_id": "92",
@@ -924,8 +927,8 @@
         {
           "val_id": "77",
           "signer": "0x97667d210b374a8852797c8bc984a0e2fac51bc7",
-          "voting_power": "75283579",
-          "share": 0.019931
+          "voting_power": "75183769",
+          "share": 0.019905
         },
         {
           "val_id": "121",
@@ -936,8 +939,8 @@
         {
           "val_id": "110",
           "signer": "0xf0245f6251bef9447a08766b9da2b07b28ad80b0",
-          "voting_power": "55022878",
-          "share": 0.014567
+          "voting_power": "54922889",
+          "share": 0.014541
         },
         {
           "val_id": "197",
@@ -954,19 +957,19 @@
         {
           "val_id": "30",
           "signer": "0xc84c1e8dffe81c8f69f2b655557ef57d5b46beb5",
-          "voting_power": "43170191",
-          "share": 0.011429
+          "voting_power": "43070191",
+          "share": 0.011403
         },
         {
           "val_id": "192",
           "signer": "0x73cc34e74d9bbe10c1854edd5600346ab05ee7d3",
-          "voting_power": "23291948",
-          "share": 0.006166
+          "voting_power": "23292050",
+          "share": 0.006167
         },
         {
           "val_id": "188",
           "signer": "0x4b265385e2f5589563238234e90ae76e71ddcab8",
-          "voting_power": "19847966",
+          "voting_power": "19848630",
           "share": 0.005255
         },
         {
@@ -979,7 +982,7 @@
           "val_id": "37",
           "signer": "0x127685d6dd6683085da4b6a041efcef1681e5c9c",
           "voting_power": "13697641",
-          "share": 0.003626
+          "share": 0.003627
         },
         {
           "val_id": "32",
@@ -991,7 +994,7 @@
           "val_id": "122",
           "signer": "0xeb4f2a75cac4bbcb4d71c252e4cc80eb80bb3a34",
           "voting_power": "9482387",
-          "share": 0.00251
+          "share": 0.002511
         },
         {
           "val_id": "109",
@@ -1021,7 +1024,7 @@
           "val_id": "130",
           "signer": "0xb2dd091ea6e591d62f565d7a18ce2a7640add227",
           "voting_power": "7242589",
-          "share": 0.001917
+          "share": 0.001918
         },
         {
           "val_id": "123",
@@ -1032,7 +1035,7 @@
         {
           "val_id": "151",
           "signer": "0x365b3d473d137995ebf776e46a8ad233006c0049",
-          "voting_power": "6805919",
+          "voting_power": "6805994",
           "share": 0.001802
         },
         {
@@ -1206,7 +1209,7 @@
         {
           "val_id": "131",
           "signer": "0xdc48bfb4259a62d67c5eb26f933ba2bee93398d8",
-          "voting_power": "1646627",
+          "voting_power": "1647166",
           "share": 0.000436
         },
         {
@@ -1427,19 +1430,55 @@
           "producer_count": 50
         },
         "current_span": {
-          "id": 15767,
-          "start_block": 99323456,
-          "end_block": 99329855,
+          "id": 15770,
+          "start_block": 99342656,
+          "end_block": 99349055,
           "producers": [
             {
-              "val_id": "94",
-              "signer": "0x264379c47e653dafa153841a995cf975b6a02ed7",
-              "voting_power": "123225843",
-              "name": "Anonymous 94"
+              "val_id": "93",
+              "signer": "0x233d596e31ed170da60209fe5701800c6b086cb7",
+              "voting_power": "110266742",
+              "name": "Anonymous 93"
             }
           ]
         },
         "recent_spans": [
+          {
+            "id": 15770,
+            "start_block": 99342656,
+            "end_block": 99349055,
+            "producers": [
+              {
+                "val_id": "93",
+                "signer": "0x233d596e31ed170da60209fe5701800c6b086cb7",
+                "voting_power": "110266742"
+              }
+            ]
+          },
+          {
+            "id": 15769,
+            "start_block": 99336256,
+            "end_block": 99342655,
+            "producers": [
+              {
+                "val_id": "92",
+                "signer": "0x9aa1e7971a94cbc400d95e593e82fb6e79fc99d8",
+                "voting_power": "77336230"
+              }
+            ]
+          },
+          {
+            "id": 15768,
+            "start_block": 99329856,
+            "end_block": 99336255,
+            "producers": [
+              {
+                "val_id": "91",
+                "signer": "0xe8de70b95a4d105aff6584a722242726016956fe",
+                "voting_power": "113380300"
+              }
+            ]
+          },
           {
             "id": 15767,
             "start_block": 99323456,
@@ -1547,106 +1586,70 @@
                 "voting_power": "123225843"
               }
             ]
-          },
-          {
-            "id": 15758,
-            "start_block": 99265856,
-            "end_block": 99272255,
-            "producers": [
-              {
-                "val_id": "93",
-                "signer": "0x233d596e31ed170da60209fe5701800c6b086cb7",
-                "voting_power": "110266742"
-              }
-            ]
-          },
-          {
-            "id": 15757,
-            "start_block": 99259456,
-            "end_block": 99265855,
-            "producers": [
-              {
-                "val_id": "92",
-                "signer": "0x9aa1e7971a94cbc400d95e593e82fb6e79fc99d8",
-                "voting_power": "77369336"
-              }
-            ]
-          },
-          {
-            "id": 15756,
-            "start_block": 99253056,
-            "end_block": 99259455,
-            "producers": [
-              {
-                "val_id": "91",
-                "signer": "0xe8de70b95a4d105aff6584a722242726016956fe",
-                "voting_power": "113380300"
-              }
-            ]
           }
         ],
         "producer_set_limit": 4,
         "vote_tally_top": [
           {
             "val_id": "91",
-            "score": "373665474369"
+            "score": "373655075112"
           },
           {
             "val_id": "92",
-            "score": "369891075638"
+            "score": "369880781424"
           },
           {
             "val_id": "93",
-            "score": "366116676907"
+            "score": "366106487736"
           },
           {
             "val_id": "94",
-            "score": "362315208000"
+            "score": "362305123872"
           }
         ],
         "fallback_producers_client_constant": "91,92,93,94",
         "blocks_by_producer_recent": {
-          "94": 19200,
           "93": 19200,
           "92": 19200,
-          "91": 19200
+          "91": 19200,
+          "94": 19200
         },
         "block_coverage_n_50": 2,
         "bor_crosscheck": {
-          "bor_block": "99318710",
+          "bor_block": "99340176",
           "bor_getCurrentValidators": [
             {
-              "signer": "0x233d596e31ed170da60209fe5701800c6b086cb7",
-              "power": "110266742"
+              "signer": "0x9aa1e7971a94cbc400d95e593e82fb6e79fc99d8",
+              "power": "77336230"
             }
           ]
         }
       },
       "weights_sorted_desc": [
-        "454812580",
+        "455052580",
         "405734608",
-        "385484372",
+        "385626122",
         "250817715",
         "207780135",
         "182282424",
         "178675045",
-        "175675302",
-        "158375233",
+        "175686654",
+        "158375507",
         "138856950",
         "123225843",
-        "118286222",
+        "118186222",
         "113380300",
         "110266742",
-        "77889391",
+        "77789391",
         "77336230",
-        "75283579",
+        "75183769",
         "72294848",
-        "55022878",
+        "54922889",
         "53090926",
         "49756971",
-        "43170191",
-        "23291948",
-        "19847966",
+        "43070191",
+        "23292050",
+        "19848630",
         "13911644",
         "13697641",
         "13209099",
@@ -1657,7 +1660,7 @@
         "7504349",
         "7242589",
         "7070015",
-        "6805919",
+        "6805994",
         "5872174",
         "5786209",
         "5645518",
@@ -1686,7 +1689,7 @@
         "1814680",
         "1779734",
         "1755152",
-        "1646627",
+        "1647166",
         "1619175",
         "1616998",
         "1615763",
