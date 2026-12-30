@@ -1698,5 +1698,22 @@
       "span_id": 15864,
       "producers": 1
     }
+  },
+  {
+    "file": "20261230T194416Z.json",
+    "t": "2026-12-30T19:44:16Z",
+    "status": "ok",
+    "avalanche": {
+      "active_validators": 585,
+      "top10_share": 0.171659,
+      "n_33": 23
+    },
+    "polygon_pos": {
+      "active_validators": 99,
+      "top10_share": 0.678669,
+      "n_33": 3,
+      "span_id": 15868,
+      "producers": 1
+    }
   }
 ]
